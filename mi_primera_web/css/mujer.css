@@ -438,6 +438,7 @@ footer {
 }
 
 @media screen and (max-width: 768px) {
+  
   .wave-container{display: none;}
   .static-title{
     display: flex;
